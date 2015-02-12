@@ -2,6 +2,10 @@ https://github.com/readium/readium-js/branches/all
 
 # Features
 
+* https://github.com/readium/readium-js/tree/feature/epub3MultipleRenditions  
+_EPUB3 Multiple Renditions (http://www.idpf.org/epub/renditions/multiple/)_  
+**STATUS**: ongoing (Daniel)
+
 * https://github.com/readium/readium-js/tree/feature/Hackathon_Jan_2014  
 _??_  
 **STATUS**: delete?
